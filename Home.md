@@ -1,2 +1,2 @@
 Diagrama de classes
-![](/diagrams/diagramaDeClasses.JPG)
+![](https://github.com/phorbs/rest-api/blob/master/diagrams/diagramaDeClasses.JPG)
